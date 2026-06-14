@@ -1,0 +1,203 @@
+# 📈 Smart Stock Trading & Portfolio Management System
+
+A Java-based desktop application that simulates a stock trading environment with portfolio management, market simulation, and financial analytics.
+
+This project was developed as part of my Java Programming Internship at CodeAlpha.
+
+The application provides users with a virtual trading experience where they can monitor market data, buy and sell stocks, manage their portfolio, track transactions, and analyze investment performance.
+
+---
+
+# 🚀 Features
+
+## 📊 Market Dashboard
+
+- Modern financial dashboard interface
+- Real-time simulated stock price updates
+- Market data visualization
+- Stock information display
+
+---
+
+## 💰 Virtual Wallet System
+
+- Starting virtual balance
+- Automatic balance calculation
+- Real-time asset tracking
+- Portfolio valuation
+
+---
+
+## 📈 Stock Trading Operations
+
+Users can:
+
+✅ Buy stocks
+✅ Sell stocks
+✅ Track owned shares
+✅ Monitor investment value
+
+Trading validations include:
+
+- Balance checking
+- Stock availability checking
+- Quantity validation
+
+---
+
+## 📁 Portfolio Management
+
+The system tracks:
+
+- Owned stocks
+- Share quantity
+- Current market value
+- Total portfolio worth
+
+---
+
+## 🧾 Transaction History
+
+Every trading activity is recorded:
+
+- Transaction type
+- Stock symbol
+- Quantity
+- Amount
+- Timestamp
+
+---
+
+## 📉 Performance Analytics
+
+Dashboard displays:
+
+- Wallet Balance
+- Portfolio Value
+- Total Assets
+- Profit / Loss
+
+---
+
+## 💾 Data Persistence
+
+Implemented file handling to save user data.
+
+Features:
+
+- Automatic save
+- Automatic load
+- Persistent portfolio data
+
+Technology:
+
+- Java Serialization
+
+---
+
+## 📄 CSV Export
+
+Users can export portfolio details into CSV format.
+
+Example:
+
+
+Stock,Quantity,Value
+
+AAPL,10,1800
+
+TSLA,5,1100
+
+
+---
+
+## 🎨 User Interface
+
+Built using Java Swing with:
+
+- Modern color theme
+- Dashboard cards
+- Interactive buttons
+- Organized tables
+- User-friendly layout
+
+---
+
+# 🛠 Technologies Used
+
+| Technology | Purpose |
+|------------|---------|
+| Java | Core Programming |
+| Java Swing | GUI Development |
+| OOP | Application Architecture |
+| ArrayList | Data Management |
+| File Handling | Data Persistence |
+| Serialization | Object Storage |
+| CSV | Report Export |
+
+---
+
+# 📂 Project Structure
+
+
+src
+
+├── model
+│ ├── Stock.java
+│ ├── PortfolioItem.java
+│ └── Transaction.java
+
+├── service
+│ ├── MarketManager.java
+│ └── PortfolioManager.java
+
+├── util
+│ └── DataManager.java
+
+├── ui
+│ └── Dashboard.java
+
+└── Main.java
+
+
+---
+
+# 🎯 Concepts Implemented
+
+- Object-Oriented Programming
+- Classes and Objects
+- Encapsulation
+- Collections Framework
+- Exception Handling
+- File Handling
+- Event Handling
+- GUI Programming
+
+---
+
+# 🔮 Future Enhancements
+
+Future improvements:
+
+- Database integration
+- User authentication
+- Real stock market API integration
+- Advanced charts
+- AI-based investment suggestions
+- Multiple user accounts
+
+
+---
+
+# 👩‍💻 Developer
+
+Lakshmi Priya Saravanan
+
+Java Programming Internship Project
+CodeAlpha
+
+---
+
+# ⭐ Project Status
+
+Completed ✅
